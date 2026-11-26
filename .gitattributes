@@ -1,0 +1,15 @@
+# Текстовые файлы
+* text=auto eol=lf
+
+*.md    text eol=lf
+*.py    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+LICENSE text eol=lf
+
+# Бинарники и игровые файлы здесь запрещены; правило — на случай ошибки.
+*.exe   binary
+*.dll   binary
+*.rpf   binary
+*.bin   binary
+*.pdb   binary

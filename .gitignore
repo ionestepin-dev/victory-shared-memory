@@ -1,0 +1,42 @@
+# Victory Shared Knowledge — только текст
+# Код, бинарники и игровые файлы живут в форках слоя, не здесь.
+
+*.exe
+*.dll
+*.sys
+*.so
+*.dylib
+*.bin
+*.rpf
+*.pdb
+*.lib
+*.obj
+*.zip
+*.7z
+*.rar
+*.iso
+*.img
+*.cab
+*.msi
+*.dds
+*.astc
+*.ktx
+*.pak
+
+# секреты
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*credentials*
+*secret*
+
+# служебное
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
