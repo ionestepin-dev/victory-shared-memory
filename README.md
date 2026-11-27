@@ -70,3 +70,9 @@ extend to game names, trademarks, or quotes from third-party code, which remain 
 This is independent community research. It is not affiliated with or endorsed by Rockstar Games,
 Take-Two, Intel, AMD, NVIDIA or Microsoft. Nothing here infringes copyright, and DRM circumvention
 is not discussed. If you believe a file violates your rights, open an issue and it will be removed.
+
+## Donate
+BTC: bc1qcjgam85nfhd6l3vu2useew0wcy3fdqq29hsr50
+USDT (TRC20): TBXHt1K2y7M3yuK964yimF96LsNGB29WXq
+
+The funds received will be used to pay for tokens required to review merge requests
